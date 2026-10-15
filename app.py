@@ -8,6 +8,8 @@ from werkzeug.utils import secure_filename
 import config
 from bot_engine import WhatsAppBotEngine
 
+import utils.transport
+import utils.session
 app = Flask(__name__, static_folder="static", template_folder="templates")
 CORS(app)
 
